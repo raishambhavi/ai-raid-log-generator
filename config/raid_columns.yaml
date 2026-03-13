@@ -1,0 +1,202 @@
+# RAID Log Column Configuration
+# Edit this file to match your organization's format. Column order = Excel column order.
+# First row will be used as header. You can add/remove columns per tab.
+
+# Team tab: PM lists Name + Role. When transcript mentions only a role (e.g. "developer", "scrum master"),
+# the Owner / Decision Maker column is filled with the matching person's name from this tab.
+# Use Scrum-style roles: Product Owner, Project Manager, Developer, Tester, Scrum Master, Stakeholder, Client, etc.
+team:
+  description: "Team & clients – Role maps to Name so transcript roles auto-fill Owner/Decision Maker"
+  columns:
+    - id: name
+      header: "Name"
+      width: 22
+    - id: role
+      header: "Role"
+      width: 22
+    - id: email
+      header: "Email"
+      width: 28
+    - id: notes
+      header: "Notes"
+      width: 35
+
+summary:
+  description: "First tab - conversation continuity and latest updates"
+  columns:
+    - id: meeting_date
+      header: "Meeting Date"
+      width: 14
+    - id: meeting_title
+      header: "Meeting Title / Context"
+      width: 30
+    - id: summary
+      header: "Summary"
+      width: 50
+    - id: key_discussion_points
+      header: "Key Discussion Points"
+      width: 45
+    - id: decisions_made
+      header: "Decisions Made (This Meeting)"
+      width: 35
+    - id: open_items
+      header: "Open Items / Parking Lot"
+      width: 35
+    - id: next_steps
+      header: "Next Steps"
+      width: 40
+    - id: next_meeting
+      header: "Next Meeting / Follow-up"
+      width: 25
+    - id: last_updated
+      header: "Last Updated"
+      width: 14
+
+risks:
+  description: "Risks tab - potential threats to project success"
+  columns:
+    - id: id
+      header: "ID"
+      width: 8
+    - id: description
+      header: "Risk Description"
+      width: 45
+    - id: category
+      header: "Category"
+      width: 18
+      # e.g. Technical, Resource, Schedule, Budget, External
+    - id: impact
+      header: "Impact"
+      width: 10
+      # H / M / L
+    - id: likelihood
+      header: "Likelihood"
+      width: 12
+    - id: risk_score
+      header: "Risk Score"
+      width: 10
+      # Impact x Likelihood
+    - id: mitigation
+      header: "Mitigation / Response"
+      width: 40
+    - id: owner
+      header: "Owner"
+      width: 20
+    - id: status
+      header: "Status"
+      width: 14
+      # Open, Mitigating, Closed, Accepted
+    - id: due_date
+      header: "Due Date"
+      width: 12
+    - id: date_raised
+      header: "Date Raised"
+      width: 12
+    - id: last_updated
+      header: "Last Updated"
+      width: 14
+
+actions:
+  description: "Actions tab - tasks and follow-ups"
+  columns:
+    - id: id
+      header: "ID"
+      width: 8
+    - id: description
+      header: "Action Description"
+      width: 45
+    - id: owner
+      header: "Owner"
+      width: 20
+    - id: due_date
+      header: "Due Date"
+      width: 12
+    - id: status
+      header: "Status"
+      width: 14
+      # Not Started, In Progress, Completed, Deferred
+    - id: priority
+      header: "Priority"
+      width: 10
+      # High / Medium / Low
+    - id: related_to
+      header: "Related To (Risk/Issue ID)"
+      width: 22
+    - id: date_raised
+      header: "Date Raised"
+      width: 12
+    - id: last_updated
+      header: "Last Updated"
+      width: 14
+
+issues:
+  description: "Issues tab - current problems requiring resolution"
+  columns:
+    - id: id
+      header: "ID"
+      width: 8
+    - id: description
+      header: "Issue Description"
+      width: 45
+    - id: impact
+      header: "Impact"
+      width: 10
+      # H / M / L
+    - id: category
+      header: "Category"
+      width: 18
+    - id: owner
+      header: "Owner"
+      width: 20
+    - id: status
+      header: "Status"
+      width: 18
+      # Raised, In Action, Resolved Pending Verification, Closed
+    - id: resolution
+      header: "Resolution / Response"
+      width: 40
+    - id: due_date
+      header: "Due Date"
+      width: 12
+    - id: date_raised
+      header: "Date Raised"
+      width: 12
+    - id: escalation
+      header: "Escalation (Y/N)"
+      width: 12
+    - id: rag_status
+      header: "RAG Status"
+      width: 10
+      # Red / Amber / Green
+    - id: last_updated
+      header: "Last Updated"
+      width: 14
+
+decisions:
+  description: "Decisions tab - agreed decisions and rationale"
+  columns:
+    - id: id
+      header: "ID"
+      width: 8
+    - id: description
+      header: "Decision"
+      width: 45
+    - id: rationale
+      header: "Rationale / Context"
+      width: 40
+    - id: decision_maker
+      header: "Decision Maker"
+      width: 20
+    - id: date_made
+      header: "Date Made"
+      width: 12
+    - id: status
+      header: "Status"
+      width: 12
+      # Proposed, Accepted, Reversed, Deferred
+    - id: related_items
+      header: "Related (Risk/Issue/Action ID)"
+      width: 28
+    - id: last_updated
+      header: "Last Updated"
+      width: 14

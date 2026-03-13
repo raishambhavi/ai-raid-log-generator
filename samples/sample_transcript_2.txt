@@ -1,0 +1,26 @@
+Sprint 24 Planning – Platform Migration
+Tuesday 18 March 2025
+
+Attendees: Mike (Scrum Master), Priya (Product Owner), Alex (Developer), Jordan (Tester), Sam (Client representative)
+
+Mike: Okay, let's get into capacity and priorities for this sprint. Priya, what's top of the backlog?
+
+Priya: The main thing is finishing the data migration scripts. We're behind because of the schema changes last week. I want the developer to own that and get it done by Friday. Second priority is the reporting API – we agreed with the client that we'd expose the new endpoints by end of sprint.
+
+Sam: Yes, we need those endpoints for our dashboard. If we don't get them, we're blocked on our side.
+
+Alex: I can do the migration first, then the API. One risk – the staging environment might not have enough disk space for the full migration run. We should check with DevOps and maybe get a contingency plan.
+
+Priya: Good catch. Let's log that. Jordan, what about testing?
+
+Jordan: I'm still waiting on the fix for the payment flow bug. That's the critical issue we raised last time – transactions are failing when currency is not USD. The developer said it was in progress. Until that's fixed I can't complete the regression pack.
+
+Alex: I'll have that fix in by Wednesday. So decision from last week stands – we're not adding any new features this sprint, only migration, API, and this bug fix.
+
+Mike: Agreed. So actions: Alex does migration and payment fix, Priya will confirm the API spec with Sam by tomorrow. I'll chase DevOps on the staging disk space. Next meeting same slot Thursday for the mid-sprint check. Anything else?
+
+Sam: We need a decision on the support model after go-live – internal only or do we bring in the vendor? Product Owner said she'd take that to leadership.
+
+Priya: Yes, I'll have an answer by our next sprint planning. I'll add it to the parking lot.
+
+Mike: Done. Let's wrap.

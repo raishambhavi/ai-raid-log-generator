@@ -1,0 +1,22 @@
+Phase 2 Kickoff – Data Analytics Platform
+Friday 21 March 2025
+
+Attendees: Chris (Project Manager), Lee (Client Sponsor), Morgan (Business Analyst), Riley (Developer), Casey (Tester)
+
+Chris: Thanks for joining. This is the Phase 2 kickoff. Lee, can you share the priorities from your side?
+
+Lee: Sure. Top priority is the new reporting dashboard. We need the business analyst to finalise the requirements doc and share it with the developer by next Tuesday. Second is access control – we decided last week that we’re going with role-based access only, no custom permissions in v1.
+
+Morgan: I’ll get the requirements doc done. One issue we’re facing is that the legacy export format isn’t documented anywhere. The developer might need to reverse-engineer it. I’d say that’s a risk if the format changes.
+
+Riley: Yeah, I can take that on. So the decision is role-based access only for Phase 2. I’ll need the signed-off requirements before I start the dashboard build.
+
+Casey: I need the test data sets from the client. Lee, can you have someone upload the sample files to the shared folder by Wednesday? Without those we can’t start test cases.
+
+Lee: I’ll get the tester the data. Our IT will upload to SharePoint by Wednesday. Can the project manager send a reminder to the team about the folder path?
+
+Chris: I’ll send the folder link and a short note to everyone by EOD Monday. Next steps: Morgan finalises requirements by Tuesday, Riley starts dashboard once that’s signed off, Casey gets test data Wednesday and starts test design. We’ll do a short sync next Friday same time to check progress. Anything in the parking lot?
+
+Lee: We still need to decide on the go-live communication plan – internal only or include external partners. I’ll take that to the steering group and we’ll have a decision by the following week.
+
+Chris: Noted. Let’s wrap.

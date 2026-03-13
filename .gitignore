@@ -1,0 +1,8 @@
+.venv/
+venv/
+.env
+*.pyc
+__pycache__/
+raid_log.xlsx
+*.xlsx
+.DS_Store

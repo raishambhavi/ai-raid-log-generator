@@ -1,0 +1,22 @@
+Project Alpha – Weekly Client Sync
+13 March 2025
+
+Attendees: Jane (Client), Tom (PM), Sarah (Tech Lead)
+
+Jane: Thanks everyone. Let’s start with the integration timeline. We’ve decided to move the go-live to the end of March to align with the new API release.
+
+Tom: Understood. So the decision is: we go live March 31st. Sarah, can you confirm the backend is ready by then?
+
+Sarah: Yes. One risk though – if the third-party API is delayed again, we’ll need a fallback. We should document that as a mitigation.
+
+Jane: Agreed. Let’s add that. Next, we have an issue with the login flow – users are getting timeouts on mobile. We need to fix this before launch.
+
+Sarah: We’re already on it. I’ll own that. Target fix by next Friday. I’d say it’s high priority.
+
+Tom: Good. Action for me: I’ll send the updated project plan to everyone by EOD tomorrow. And we agreed last time that design would sign off on the UI by Wednesday – can we confirm that’s still the case?
+
+Jane: Yes, that’s the plan. One more thing – we need to decide whether we use the blue or green theme for the dashboard. I’ll confirm with marketing and we’ll have a decision by our next call.
+
+Sarah: Sounds good. So next steps: I fix the mobile login issue, Tom sends the plan, and we get design sign-off by Wednesday. Let’s meet again same time next week to review.
+
+Tom: Next meeting: 20 March, 10am. I’ll send the invite.
